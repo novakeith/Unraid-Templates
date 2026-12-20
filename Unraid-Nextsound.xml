@@ -16,8 +16,8 @@
   <Requires>No extra requirements.</Requires>
   <License>AGPL-3.0</License>
 
-  <Screenshot>https://novakeith.net/wp-content/uploads/2026/03/Songpage1.png</Screenshot>
-  <Screenshot>https://novakeith.net/wp-content/uploads/2026/03/Songpage-2.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/novakeith/Unraid-Templates/main/images/unraid-nextsound-screenshot.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/novakeith/Unraid-Templates/main/images/unraid-nextsound-screenshot-2.png</Screenshot>
   
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/novakeith/Unraid-Templates/refs/heads/main/Unraid-Nextsound.xml</TemplateURL>
