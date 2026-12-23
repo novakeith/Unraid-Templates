@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Chorenauts</Name>
+  <Repository>novakeith/chorenauts:latest</Repository>
+  <Registry>https://hub.docker.com/r/novakeith/chorenauts/</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/novakeith/Unraid-Templates/issues</Support>
+  <Project>https://github.com/novakeith/Unraid-Templates</Project>
+  <Overview>Chorenauts is a space-themed chore dashboard for families. Kids claim missions, earn stardust, and spend it on rewards you choose, while their rocket travels a star map from the Moon to Andromeda. Parents approve chores and hand out rewards from a PIN-locked Mission Control. It works on a shared tablet and on phones, and has a picture-based mode for kids who can't read yet. It is meant for your home network only, so please don't expose it to the internet.</Overview>
+
+  <Category>Productivity: HomeAutomation:</Category>
+  <ExtraSearchTerms>chores chore chart kids family tasks rewards allowance space</ExtraSearchTerms>
+  <Requires>No extra requirements.</Requires>
+
+  <WebUI>http://[IP]:[PORT:3000]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/novakeith/Unraid-Templates/refs/heads/main/Unraid-Chorenauts.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/novakeith/Unraid-Templates/refs/heads/main/chorenauts.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+
+  <DonateText>Support me on Ko-Fi</DonateText>
+  <DonateLink>https://www.ko-fi.com/knovak</DonateLink>
+
+  <Config Name="Web UI Port" Target="3000" Default="3000" Mode="tcp" Description="Port for the web interface. Change it if another container already uses 3000." Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/chorenauts" Mode="rw" Description="Holds the database and its daily backups. Give Chorenauts a folder of its own, because it takes ownership of everything inside." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID that owns the data folder. 99 is Unraid's nobody." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID that owns the data folder. 100 is Unraid's users." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>
