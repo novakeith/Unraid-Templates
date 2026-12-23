@@ -14,6 +14,7 @@
   <Category>Productivity: HomeAutomation:</Category>
   <ExtraSearchTerms>chores chore chart kids family tasks rewards allowance space</ExtraSearchTerms>
   <Requires>No extra requirements.</Requires>
+  <License>AGPL-3.0</License>
 
   <WebUI>http://[IP]:[PORT:3000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/novakeith/Unraid-Templates/refs/heads/main/Unraid-Chorenauts.xml</TemplateURL>
@@ -30,4 +31,5 @@
   <Config Name="Data" Target="/data" Default="/mnt/user/appdata/chorenauts" Mode="rw" Description="Holds the database and its daily backups. Give Chorenauts a folder of its own, because it takes ownership of everything inside." Type="Path" Display="always" Required="true" Mask="false"/>
   <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID that owns the data folder. 99 is Unraid's nobody." Type="Variable" Display="advanced" Required="false" Mask="false"/>
   <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID that owns the data folder. 100 is Unraid's users." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <TailscaleStateDir/>
 </Container>
